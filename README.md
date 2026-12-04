@@ -1,7 +1,27 @@
 # time-counter
-..한국어로 주석처리한거 알고<br>
-jqewjwfe쓴것도 알고..!((절대 몰라서 스펠 막쓴거 아님!!<br>
-소스 으어엄청 마니 퍼온것도 아는데ㅔ!<br>
-시간이 없었어요..><<br>
-히히 잘만든것 같으니까 봐줘요!<br>
-아 맞다 00:00:00되면 노래 트는거 가능하신분! (디스콜다)**KeuHeum#2111**로 연락주세요!
+5년만에 현대식으로 재작성한 시계입니다.
+
+[`https://keuheum.github.io/time-counter`](https://keuheum.github.io/time-counter)으로 접속하실 수 있습니다.
+
+Feature
+---
+- 현재 날짜와 시간, 남은 시간을 표시합니다.
+- 매일 자정에 3분간 컨페티가 날립니다.
+
+<h1 align="center">
+  <a href="https://keuheum.github.io/time-counter">
+    <img src="preview/screenshot_confetti.png" alt="Preview">
+  </a>
+</h1>
+
+Changes
+---
+- jQuery 및 레거시 코드 제거
+- 파일 분리 및 가독성 개선
+- [`Bpmf Huninn`](https://fonts.google.com/share?selection.family=Bpmf+Huninn) 폰트 적용
+
+
+Todo
+---
+- [ ] [`confetti.js`](confetti.js)를 Class를 사용한 방식으로 개선
+- [ ] UI 개선
